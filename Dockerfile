@@ -12,7 +12,7 @@ COPY . .
 
 EXPOSE 8000
 
-CMD [ "uvicorn","main:app", "--host", "0.0.0.0", "--port", "8000" ]
+CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8080"]
 
 # docker build -f Dockerfile -t task-tracker-api .
 # docker run -d -p 8000:8000 task-tracker-api
